@@ -1,0 +1,26 @@
+{
+  "id": "./manage",
+  "name": "拾光工作室",
+  "short_name": "拾光工作室",
+  "description": "绘画队列、成图审核与画廊管理",
+  "lang": "zh-CN",
+  "start_url": "./manage?app=1",
+  "scope": "./manage",
+  "display": "standalone",
+  "background_color": "#101719",
+  "theme_color": "#101719",
+  "icons": [
+    {
+      "src": "studio-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "studio.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

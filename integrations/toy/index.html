@@ -1,0 +1,50 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>拾光画廊 · 灵感明信片</title>
+<script src="//s1.hdslb.com/bfs/seed/toy/app/sdk/toy-sdk.js"></script>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#10171e;color:#f6f1df;font:15px/1.65 system-ui,"PingFang SC",sans-serif}main{max-width:880px;margin:auto;padding:clamp(64px,10vh,100px) 20px 72px}header,.row{display:flex;align-items:center;justify-content:space-between;gap:10px}header{margin-bottom:20px}small{letter-spacing:3px;font:12px monospace;color:#b0d5cf}h1{font:650 clamp(22px,4vw,32px) serif;margin:5px 0 0}figure{margin:0;border:6px solid #eee9d9;background:#eee9d9;border-radius:4px;box-shadow:0 18px 60px #0004;transform:rotate(-.55deg);overflow:hidden}svg{width:100%;display:block}figcaption{padding:14px;color:#242c31;font-family:serif;display:flex;align-items:center;gap:12px;justify-content:space-between}#poem{font-size:clamp(14px,2.4vw,20px)}#serial{font:12px monospace;white-space:nowrap}button{font:inherit;border:1px solid #ffffff35;border-radius:26px;padding:9px 18px;color:inherit;background:#1a242d;cursor:pointer}button:hover,button[aria-pressed=true]{color:#b7f8e8;border-color:#8fd7c5}.pal{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 30px;justify-content:center}.pal button{font-size:14px;padding:7px 14px}section{border-top:1px solid #425254;padding-top:21px}h2{font:600 20px serif;margin:0}p{color:#b7c2c9;font-size:14px;margin:8px 0 16px}#save{background:#c8eddf;color:#102622;font-weight:650}button:disabled{opacity:.55;cursor:progress}.acts{display:flex;flex-wrap:wrap;gap:10px}#status{color:#ffdb9c;white-space:pre-line;overflow-wrap:anywhere}#receipt{background:#1c3034;padding:18px;margin-top:15px;border-radius:10px}#receipt p{margin:6px 0}strong{color:#bdf1d4;letter-spacing:1px}#card{letter-spacing:2px}.rays{mix-blend-mode:screen}@media(max-width:480px){main{padding-top:82px}figcaption{padding:10px 4px}#serial{font-size:10px}.pal{margin:20px 0}.acts button{padding:8px 14px}}
+</style></head><body><main><header><div><small>LIGHT  /  POSTCARD</small><h1>拾光画廊 · 灵感明信片</h1></div><small>✦</small></header>
+<figure><svg viewBox="0 0 800 400" role="img" aria-label="山湾里的月亮、群星、灯塔与帆船"><defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop id="top" stop-color="#132346"/><stop offset="1" id="bottom" stop-color="#62aca7"/></linearGradient><linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop id="sea" stop-color="#39888d"/><stop offset="1" stop-color="#14253d"/></linearGradient><radialGradient id="halo"><stop stop-color="#ffefbc" stop-opacity=".5"/><stop offset="1" stop-color="#ffefbc" stop-opacity="0"/></radialGradient></defs>
+<rect width="800" height="276" fill="url(#sky)"/><g id="stars"></g><circle id="glow" cx="510" cy="138" r="134" fill="url(#halo)"/><circle id="moon" cx="510" cy="138" r="52" fill="#fff3cd"/>
+<path d="M0 235 96 154 125 178 216 135 320 216 365 206 415 247 525 211 580 217 720 143 800 165V280H0" fill="#203653" opacity=".47"/>
+<path d="M0 199 52 218 115 199 243 242 309 228 422 269 581 247 722 198 800 205V281H0" fill="#142e46"/>
+<rect y="273" width="800" height="127" fill="url(#water)"/><g id="waves"></g>
+<path d="M0 238 87 257 155 263 248 299 193 304 128 299 0 336Z" fill="#0c2238"/>
+<path d="M137 258 145 185H161L169 266Z" fill="#e3e5d2"/><path d="M153 185H161L169 266 155 261Z" fill="#96a5a0"/>
+<path d="M142 198H165L166 214H140Z" fill="#c75a44"/><path d="M138 185H168M153 151V173" stroke="#0e2132" stroke-width="4"/>
+<rect x="144" y="170" width="18" height="13" fill="#ffda80"/><path d="M138 170 153 157 168 170Z" fill="#182c3b"/><path d="M158 175 395 138 390 211Z" fill="#ffdb7a" opacity=".16"/><circle cx="153" cy="176" r="45" fill="url(#halo)"/>
+<g transform="translate(624 287)"><path d="M-32 0H22L12 9H-26Z" fill="#0b2634"/><path d="M0 -52V-5H-26Z M4 -34 20 -5H4Z" fill="#fff0cd"/><path d="M0 0V-57" stroke="#102635" stroke-width="2"/></g><path d="M590 400 716 347 800 327V400Z" fill="#0b1b29"/><g id="trees"></g></svg>
+<figcaption><span id="poem"></span><span id="serial"></span></figcaption></figure>
+<div class="pal"><button>月下潮汐</button><button>落日余晖</button><button>薄雾晨星</button><button>极光入海</button></div>
+<section><h2>收藏这一刻，登记灵感</h2><p>选一个你想看的色调。所有人都能欣赏四张明信片。登录 B 站并关注作者后，可把选择和登记号存进自己的 Toy 云存档。</p>
+<div class="acts"><button id="save">验证关注并登记</button><button id="follow">去作者主页 ↗</button></div>
+<p id="status" role="status"></p><div id="receipt" hidden><strong id="card"></strong><p>这是你的个人存档。要参与画廊，请在 B 站私信作者这张登记卡。作者核对后会给你一次性邀请。登记号本身不授予权限，请勿公开发送。</p><button id="copy">复制登记信息</button></div>
+<p>本站不会要求密码或登录凭证，也不会自动关注作者。登记仅保存在你的 B 站 Toy 云存档，作者不会自动收到。</p></section></main>
+<script>
+const $=id=>document.getElementById(id),buttons=[...document.querySelectorAll('.pal button')],colors=[['#132346','#62aca7','#39888d','月光沿着潮汐，停在你的窗前。'],['#462547','#ff9867','#c46663','落日把回家的航线涂成金色。'],['#465f8f','#e8c5ba','#7894aa','雾从山间散去，最后一颗星还亮着。'],['#142344','#53ddae','#23716f','北风将一条发光的河送进海里。']]
+let choice=0,slip=''
+function pick(i){choice=i;const c=colors[i];['top','bottom','sea'].forEach((k,n)=>$(k).setAttribute('stop-color',c[n]));$('poem').textContent=c[3];$('serial').textContent='0'+(i+1)+' / 04';buttons.forEach((b,n)=>b.setAttribute('aria-pressed',n===i));$('receipt').hidden=true;$('status').textContent=''}
+let z=236;function rnd(){z=z*48271%2147483647;return z/2147483647}
+function shape(g,name,attrs){let el=document.createElementNS('http://www.w3.org/2000/svg',name);for(let k in attrs)el.setAttribute(k,attrs[k]);$(g).append(el)}
+for(let i=0;i<115;i++)shape('stars','circle',{cx:rnd()*800,cy:rnd()*215,r:.4+rnd()*1.3,fill:'#fff5c9',opacity:.15+.8*rnd()})
+for(let i=0;i<130;i++){let y=rnd()*124,w=rnd()*54;shape('waves','rect',{x:i%2?rnd()*800:510+(rnd()-.5)*(35+y)-w/2,y:y+275,width:w,height:.6+1.3*rnd(),fill:'#ffedb8',opacity:i%2?.18:.45})}
+for(let i=0;i<15;i++){let x=680+rnd()*120,y=388-(x-680)*.33,h=40+rnd()*100;shape('trees','path',{d:'M'+x+' '+(y-h)+'l-18 '+h+'h36Z',fill:'#0b1b29'})}
+buttons.forEach((b,i)=>b.onclick=()=>pick(i));pick(0)
+$('follow').onclick=async()=>{try{await window.toy.navigate({type:'space',id:'0'})}catch{$('status').textContent='请在 B 站打开作者主页，关注后回到这里。'}}
+$('save').onclick=async()=>{
+ const b=$('save');b.disabled=true;buttons.forEach(v=>v.disabled=true);$('receipt').hidden=true;$('status').textContent='正在读取登录与关注状态…'
+ try{
+ const sdk=window.toy
+ if(!sdk||!await sdk.isSupport('getAuthorRelation'))throw Error()
+ const relation=await sdk.getAuthorRelation()
+ if(relation?.status!=='ok'){ $('status').textContent='暂未确认登录状态。请登录 B 站后重试。';return }
+ if(relation.data?.isFollowing!==true){$('status').textContent='关注作者后可以登记。完成关注后请再点一次验证。';return}
+ const old=await sdk.getCloudStorage(['galleryCard'])
+ const id=/^TY-[0-9A-F]{16}$/.test(old?.galleryCard)?old.galleryCard:'TY-'+Array.from(crypto.getRandomValues(new Uint8Array(8)),n=>n.toString(16).padStart(2,'0')).join('').toUpperCase()
+ await sdk.setCloudStorage({galleryCard:id,galleryScene:String(choice)})
+ slip='拾光画廊 · '+buttons[choice].textContent+' · '+id
+ $('status').textContent='已登记在你的 Toy 云存档。';$('card').textContent=slip;$('receipt').hidden=false
+ }catch{$('status').textContent='未完成登记。请登录 B 站，在 App 或电脑端打开正式发布的 Toy 后重试。'}finally{b.disabled=false;buttons.forEach(v=>v.disabled=false)}
+}
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText(slip);$('status').textContent='登记信息已复制。'}catch{$('status').textContent='请长按登记信息复制。'}}
+</script></body></html>

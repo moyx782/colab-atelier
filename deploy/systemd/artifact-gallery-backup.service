@@ -1,0 +1,12 @@
+[Unit]
+Description=Snapshot gallery metadata and images
+[Service]
+Type=oneshot
+ExecStart=/opt/artifact-gallery/backup.sh
+UMask=0077
+Nice=15
+IOSchedulingClass=idle
+ProtectHome=true
+PrivateTmp=true
+NoNewPrivileges=true
+MemoryMax=128M

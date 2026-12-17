@@ -1,0 +1,32 @@
+[Unit]
+Description=Gallery feedback and moderation
+After=network.target artifact-site.service
+[Service]
+User=artifact-gallery
+Group=artifact-gallery
+WorkingDirectory=/opt/artifact-gallery
+StateDirectory=artifact-gallery
+StateDirectoryMode=0700
+EnvironmentFile=/etc/artifact-gallery.env
+ExecStart=/opt/artifact-site/current/usr/local/bin/node --max-old-space-size=92 /opt/artifact-gallery/server.cjs
+Restart=on-failure
+RestartSec=5
+UMask=0077
+MemoryMax=244M
+CPUQuota=65%
+TasksMax=34
+NoNewPrivileges=true
+ProtectHome=true
+ProtectSystem=strict
+PrivateTmp=true
+PrivateDevices=true
+ProtectControlGroups=true
+ProtectKernelModules=true
+ProtectKernelTunables=true
+ProtectKernelLogs=true
+RestrictSUIDSGID=true
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+CapabilityBoundingSet=
+LimitCORE=0
+[Install]
+WantedBy=multi-user.target

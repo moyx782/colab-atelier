@@ -1,0 +1,7 @@
+[Unit]
+Description=Gallery backup at 04:32 China Standard Time
+[Timer]
+OnCalendar=*-*-* 20:32:00 UTC
+Persistent=true
+[Install]
+WantedBy=timers.target

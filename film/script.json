@@ -1,0 +1,138 @@
+[
+  [
+    "电脑关机，画还在继续",
+    [
+      [
+        "这两张领航员插画，用的是同一块显卡。",
+        "One GPU drew both of these skyship pilots."
+      ],
+      [
+        "画完第二张，它就被释放了。",
+        "After the second image, we released it."
+      ],
+      [
+        "我用 Google Colab，搭了一间按需开工的画室。",
+        "Here's my on-demand studio, built with Google Colab."
+      ]
+    ]
+  ],
+  [
+    "三个地方，各做一件事",
+    [
+      [
+        "我在平板上写下想画的内容。",
+        "I describe the picture on my tablet."
+      ],
+      [
+        "一台小服务器保存任务，也负责调度。",
+        "A small server saves the job and runs the queue."
+      ],
+      [
+        "真正画图的是云端的 L4，电脑可以关机。",
+        "An L4 in the cloud draws it. My laptop can stay off."
+      ]
+    ]
+  ],
+  [
+    "先选画面，再确认开工",
+    [
+      [
+        "这次，我想画一位穿飞行夹克的领航员。",
+        "This time I want a pilot in a flight jacket."
+      ],
+      [
+        "选横构图，画两张，看看围巾怎么飘。",
+        "Two wide shots. Let's see how the scarf moves."
+      ],
+      [
+        "访客可以提创意，只有我确认后才会入队。",
+        "Visitors can suggest ideas. I choose which ones to run."
+      ]
+    ]
+  ],
+  [
+    "每分钟检查本地队列",
+    [
+      [
+        "服务器大约每分钟检查一次本地队列。",
+        "About once a minute, the server checks its local queue."
+      ],
+      [
+        "队列为空，就不联系 Google，也不申请显卡。",
+        "An empty queue means no Google calls and no GPU."
+      ],
+      [
+        "有任务才检查授权、订阅和 L4 是否可用。",
+        "New job? Check access, subscription and L4 eligibility."
+      ]
+    ]
+  ],
+  [
+    "一次启动，连续出图",
+    [
+      [
+        "首次启动，要准备绘画环境和模型。",
+        "The first run has to set up the tools and download the model."
+      ],
+      [
+        "同一批里，下一张可以直接换个随机种子。",
+        "In the same batch, we can simply change the seed."
+      ],
+      [
+        "平时默认八张，今天只画两张做实测。",
+        "The default is eight images. Today's test uses two."
+      ]
+    ]
+  ],
+  [
+    "回传一张，核对一张",
+    [
+      [
+        "每张原图都会单独传回服务器。",
+        "Each original comes back to the server separately."
+      ],
+      [
+        "两端比对文件指纹，确认内容一致。",
+        "Both ends compare hashes to verify the file."
+      ],
+      [
+        "看这两张，围巾和远处的飞船都有变化。",
+        "Notice how the scarf and the airship change between shots."
+      ]
+    ]
+  ],
+  [
+    "实测记录，按时间复盘",
+    [
+      [
+        "从申请到第一张入库，用了三分零六秒。",
+        "The first image took three minutes and six seconds."
+      ],
+      [
+        "二十三秒后，第二张也画好了。",
+        "The second arrived twenty-three seconds later."
+      ],
+      [
+        "临时监控接手收尾，五秒后确认释放。",
+        "A fallback monitor confirmed release five seconds later."
+      ]
+    ]
+  ],
+  [
+    "把最后的选择留给人",
+    [
+      [
+        "新图先进入待审核，由我决定是否展示。",
+        "New images wait for my review before they go on display."
+      ],
+      [
+        "遇到额度或资源不足，任务会等待重试。",
+        "If quota or capacity runs low, the queue can wait and retry."
+      ],
+      [
+        "整个流程和代码，都放在了 Colab Atelier 仓库。",
+        "The code and walkthrough are in the Colab Atelier repository."
+      ]
+    ]
+  ]
+]

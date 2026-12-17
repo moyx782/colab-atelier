@@ -1,0 +1,21 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><title>拾光画廊 · 作品与灵感</title><link rel="stylesheet" href="app.css"><script src="gallery.js" defer></script></head>
+<body><div class="wrap"><header><a class="brand" href="./"><svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="m20 1 4 14 14 5-14 4-4 15-5-15L1 20l14-5Z" fill="currentColor"/><circle cx="31" cy="8" r="3" fill="#ffba7b"/></svg>拾光画廊</a><nav><a href="manage">作者后台</a><button id="account">参与登记</button></nav></header>
+<main><section class="hero" id="hero" hidden><img id="featured" alt=""><div class="shade"></div><div class="intro"><div class="kicker" id="index">FEATURED</div><h1 id="title"></h1><p>这幅画里，你最想留下哪一瞬？</p><div class="row"><button id="rate" class="solid">☆  写评价</button><button id="idea" class="glass">✦  提个构想</button></div></div><div class="arrows"><button id="prev" aria-label="上一个作品">←</button><button id="next" aria-label="下一个作品">→</button></div></section>
+<div class="bar" id="works"><div><div class="kicker">THE COLLECTION</div><h2>全部作品 <small id="total"></small></h2></div><select aria-label="作品排序" id="sort"><option value="latest">最新发布</option><option value="stars">评分最高</option><option value="popular">评价最多</option></select></div>
+<section class="grid" id="list" aria-label="画廊作品"><p>正在载入画廊…</p></section></main>
+<footer>拾光画廊　·　AI 辅助创作 <button id="about">参与说明</button></footer></div>
+<dialog id="viewer"><div class="split"><div class="stage"><img alt="" id="large"><div class="row"><button id="before" aria-label="上一幅">←</button><button id="full">查看大图</button><button id="after" aria-label="下一幅">→</button></div></div>
+<aside><div class="bar short"><h2 id="name"></h2><button class="close" data-close aria-label="关闭">×</button></div><p id="score"></p>
+<div class="tabs"><button id="reviewTab">写评价</button><button id="ideaTab">提构想</button></div>
+<form id="message"><div id="stars" class="row" aria-label="评分"></div><label for="body" id="label"></label><textarea id="body" rows="4" maxlength="480"></textarea><p id="tips" class="small"></p><button class="solid wide" id="send">提交</button></form>
+<section class="posts"><h3>观众留言</h3><div id="comments"></div></section></aside></div></dialog>
+<dialog id="auth" class="panel"><div class="bar short"><h2>参与登记</h2><button class="close" data-close aria-label="关闭">×</button></div>
+<p>浏览不需要登录。评价或投稿前，请选择一种方式验证身份。本站不收集 B 站密码和 Cookie。</p>
+<div class="tabs"><button id="bySign" class="chosen">签名验证</button><button id="byToy">Toy 登记</button><button id="byInvite">邀请码</button></div>
+<section id="toy" hidden><h3>灵感明信片</h3><p id="toyInfo">在 B 站登录并关注作者，完成 Toy 登记后，通过站内私信把登记卡发给作者。作者核对后会返回一次性邀请码，无需修改签名。</p><a class="btn" id="toyLink" target="_blank" rel="noopener noreferrer" hidden>打开 B 站 Toy ↗</a><p id="toyState" class="small"></p></section>
+<label for="uid">B 站 UID</label><input id="uid" inputmode="numeric" maxlength="19" autocomplete="off" placeholder="个人空间里的数字 UID">
+<section id="signature"><button class="solid wide" id="start">获取签名验证码</button><div id="codebox" hidden><div class="code"><code id="code"></code><button id="copy">复制</button></div><p>请在你自己的 B 站个人签名末尾临时添加上方验证码，保存后回到当前浏览器核验。15 分钟内有效，成功后即可删去。请勿使用他人提供的验证码。</p><button class="solid wide" id="check">已保存，核验公开签名</button></div></section>
+<section id="invitation" hidden><label for="token">一次性邀请码</label><input id="token" maxlength="48" autocomplete="off" placeholder="由作者私信发放"><button id="redeem" class="solid wide">使用邀请码</button></section>
+<p class="small">UID 仅用于身份核对、反滥用和站主管理。验证状态保留 30 天，在新浏览器重新绑定后，旧会话会退出。</p></dialog>
+<dialog id="help" class="panel"><div class="bar short"><h2 id="head">参与说明</h2><button class="close" data-close aria-label="关闭">×</button></div><div id="info"></div></dialog>
+<div role="status" id="notice" hidden></div></body></html>
